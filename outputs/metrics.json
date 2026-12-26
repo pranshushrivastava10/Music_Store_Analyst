@@ -1,0 +1,730 @@
+{
+  "kpi": {
+    "tables": {
+      "album": 347,
+      "artist": 275,
+      "customer": 59,
+      "employee": 9,
+      "genre": 25,
+      "invoice": 614,
+      "invoice_line": 4757,
+      "media_type": 5,
+      "playlist": 18,
+      "playlist_track": 8715,
+      "track": 3503
+    },
+    "revenue": 4709.43,
+    "invoices": 614,
+    "customers": 59,
+    "tracks": 3503,
+    "rock_listeners": 59
+  },
+  "answers": {
+    "senior_most_employee": [
+      {
+        "title": "Senior General Manager",
+        "first_name": "Mohan",
+        "last_name": "Madan",
+        "levels": "L7"
+      }
+    ],
+    "invoices_by_country": [
+      {
+        "country": "USA",
+        "invoices": 131,
+        "revenue": 1040.49
+      },
+      {
+        "country": "Canada",
+        "invoices": 76,
+        "revenue": 535.59
+      },
+      {
+        "country": "Brazil",
+        "invoices": 61,
+        "revenue": 427.68
+      },
+      {
+        "country": "France",
+        "invoices": 50,
+        "revenue": 389.07
+      },
+      {
+        "country": "Germany",
+        "invoices": 41,
+        "revenue": 334.62
+      },
+      {
+        "country": "Czech Republic",
+        "invoices": 30,
+        "revenue": 273.24
+      },
+      {
+        "country": "Portugal",
+        "invoices": 29,
+        "revenue": 185.13
+      },
+      {
+        "country": "United Kingdom",
+        "invoices": 28,
+        "revenue": 245.52
+      },
+      {
+        "country": "India",
+        "invoices": 21,
+        "revenue": 183.15
+      },
+      {
+        "country": "Ireland",
+        "invoices": 13,
+        "revenue": 114.84
+      },
+      {
+        "country": "Chile",
+        "invoices": 13,
+        "revenue": 97.02
+      },
+      {
+        "country": "Spain",
+        "invoices": 11,
+        "revenue": 98.01
+      },
+      {
+        "country": "Finland",
+        "invoices": 11,
+        "revenue": 79.2
+      },
+      {
+        "country": "Sweden",
+        "invoices": 10,
+        "revenue": 75.24
+      },
+      {
+        "country": "Poland",
+        "invoices": 10,
+        "revenue": 76.23
+      },
+      {
+        "country": "Netherlands",
+        "invoices": 10,
+        "revenue": 65.34
+      },
+      {
+        "country": "Hungary",
+        "invoices": 10,
+        "revenue": 78.21
+      },
+      {
+        "country": "Denmark",
+        "invoices": 10,
+        "revenue": 37.62
+      },
+      {
+        "country": "Australia",
+        "invoices": 10,
+        "revenue": 81.18
+      },
+      {
+        "country": "Norway",
+        "invoices": 9,
+        "revenue": 72.27
+      },
+      {
+        "country": "Italy",
+        "invoices": 9,
+        "revenue": 50.49
+      },
+      {
+        "country": "Austria",
+        "invoices": 9,
+        "revenue": 69.3
+      },
+      {
+        "country": "Belgium",
+        "invoices": 7,
+        "revenue": 60.39
+      },
+      {
+        "country": "Argentina",
+        "invoices": 5,
+        "revenue": 39.6
+      }
+    ],
+    "top3_invoice_totals": [
+      {
+        "total": 23.76
+      },
+      {
+        "total": 19.8
+      },
+      {
+        "total": 19.8
+      }
+    ],
+    "best_city": [
+      {
+        "city": "Prague",
+        "country": "Czech Republic",
+        "revenue": 273.24
+      },
+      {
+        "city": "Mountain View",
+        "country": "USA",
+        "revenue": 169.29
+      },
+      {
+        "city": "London",
+        "country": "United Kingdom",
+        "revenue": 166.32
+      },
+      {
+        "city": "Berlin",
+        "country": "Germany",
+        "revenue": 158.4
+      },
+      {
+        "city": "Paris",
+        "country": "France",
+        "revenue": 151.47
+      }
+    ],
+    "best_customer": [
+      {
+        "first_name": "Franti\u0161ek",
+        "last_name": "Wichterlov\u00e1",
+        "country": "Czech Republic",
+        "spent": 144.54
+      },
+      {
+        "first_name": "Helena",
+        "last_name": "Hol\u00fd",
+        "country": "Czech Republic",
+        "spent": 128.7
+      },
+      {
+        "first_name": "Hugh",
+        "last_name": "O'Reilly",
+        "country": "Ireland",
+        "spent": 114.84
+      },
+      {
+        "first_name": "Manoj",
+        "last_name": "Pareek",
+        "country": "India",
+        "spent": 111.87
+      },
+      {
+        "first_name": "Lu\u00eds",
+        "last_name": "Gon\u00e7alves",
+        "country": "Brazil",
+        "spent": 108.9
+      }
+    ],
+    "top_rock_artists": [
+      {
+        "artist": "Led Zeppelin",
+        "rock_tracks": 114
+      },
+      {
+        "artist": "U2",
+        "rock_tracks": 112
+      },
+      {
+        "artist": "Deep Purple",
+        "rock_tracks": 92
+      },
+      {
+        "artist": "Iron Maiden",
+        "rock_tracks": 81
+      },
+      {
+        "artist": "Pearl Jam",
+        "rock_tracks": 54
+      },
+      {
+        "artist": "Van Halen",
+        "rock_tracks": 52
+      },
+      {
+        "artist": "Queen",
+        "rock_tracks": 45
+      },
+      {
+        "artist": "The Rolling Stones",
+        "rock_tracks": 41
+      },
+      {
+        "artist": "Creedence Clearwater Revival",
+        "rock_tracks": 40
+      },
+      {
+        "artist": "Kiss",
+        "rock_tracks": 35
+      }
+    ],
+    "revenue_by_genre": [
+      {
+        "genre": "Rock",
+        "purchases": 2635,
+        "revenue": 2608.65
+      },
+      {
+        "genre": "Metal",
+        "purchases": 619,
+        "revenue": 612.81
+      },
+      {
+        "genre": "Alternative & Punk",
+        "purchases": 492,
+        "revenue": 487.08
+      },
+      {
+        "genre": "Latin",
+        "purchases": 167,
+        "revenue": 165.33
+      },
+      {
+        "genre": "R&B/Soul",
+        "purchases": 159,
+        "revenue": 157.41
+      },
+      {
+        "genre": "Blues",
+        "purchases": 124,
+        "revenue": 122.76
+      },
+      {
+        "genre": "Jazz",
+        "purchases": 121,
+        "revenue": 119.79
+      },
+      {
+        "genre": "Alternative",
+        "purchases": 117,
+        "revenue": 115.83
+      },
+      {
+        "genre": "Easy Listening",
+        "purchases": 74,
+        "revenue": 73.26
+      },
+      {
+        "genre": "Pop",
+        "purchases": 63,
+        "revenue": 62.37
+      },
+      {
+        "genre": "Electronica/Dance",
+        "purchases": 55,
+        "revenue": 54.45
+      },
+      {
+        "genre": "Classical",
+        "purchases": 47,
+        "revenue": 46.53
+      },
+      {
+        "genre": "Reggae",
+        "purchases": 35,
+        "revenue": 34.65
+      },
+      {
+        "genre": "Hip Hop/Rap",
+        "purchases": 33,
+        "revenue": 32.67
+      },
+      {
+        "genre": "Heavy Metal",
+        "purchases": 8,
+        "revenue": 7.92
+      },
+      {
+        "genre": "Soundtrack",
+        "purchases": 5,
+        "revenue": 4.95
+      },
+      {
+        "genre": "TV Shows",
+        "purchases": 2,
+        "revenue": 1.98
+      },
+      {
+        "genre": "Drama",
+        "purchases": 1,
+        "revenue": 0.99
+      }
+    ],
+    "top_customer_per_country": [
+      {
+        "country": "Czech Republic",
+        "first_name": "Franti\u0161ek",
+        "last_name": "Wichterlov\u00e1",
+        "spent": 144.54
+      },
+      {
+        "country": "Ireland",
+        "first_name": "Hugh",
+        "last_name": "O'Reilly",
+        "spent": 114.84
+      },
+      {
+        "country": "India",
+        "first_name": "Manoj",
+        "last_name": "Pareek",
+        "spent": 111.87
+      },
+      {
+        "country": "Brazil",
+        "first_name": "Lu\u00eds",
+        "last_name": "Gon\u00e7alves",
+        "spent": 108.9
+      },
+      {
+        "country": "Portugal",
+        "first_name": "Jo\u00e3o",
+        "last_name": "Fernandes",
+        "spent": 102.96
+      },
+      {
+        "country": "Canada",
+        "first_name": "Fran\u00e7ois",
+        "last_name": "Tremblay",
+        "spent": 99.99
+      },
+      {
+        "country": "France",
+        "first_name": "Wyatt",
+        "last_name": "Girard",
+        "spent": 99.99
+      },
+      {
+        "country": "Spain",
+        "first_name": "Enrique",
+        "last_name": "Mu\u00f1oz",
+        "spent": 98.01
+      },
+      {
+        "country": "USA",
+        "first_name": "Jack",
+        "last_name": "Smith",
+        "spent": 98.01
+      },
+      {
+        "country": "United Kingdom",
+        "first_name": "Phil",
+        "last_name": "Hughes",
+        "spent": 98.01
+      },
+      {
+        "country": "Chile",
+        "first_name": "Luis",
+        "last_name": "Rojas",
+        "spent": 97.02
+      },
+      {
+        "country": "Germany",
+        "first_name": "Fynn",
+        "last_name": "Zimmermann",
+        "spent": 94.05
+      },
+      {
+        "country": "Australia",
+        "first_name": "Mark",
+        "last_name": "Taylor",
+        "spent": 81.18
+      },
+      {
+        "country": "Finland",
+        "first_name": "Terhi",
+        "last_name": "H\u00e4m\u00e4l\u00e4inen",
+        "spent": 79.2
+      },
+      {
+        "country": "Hungary",
+        "first_name": "Ladislav",
+        "last_name": "Kov\u00e1cs",
+        "spent": 78.21
+      },
+      {
+        "country": "Poland",
+        "first_name": "Stanis\u0142aw",
+        "last_name": "W\u00f3jcik",
+        "spent": 76.23
+      },
+      {
+        "country": "Sweden",
+        "first_name": "Joakim",
+        "last_name": "Johansson",
+        "spent": 75.24
+      },
+      {
+        "country": "Norway",
+        "first_name": "Bj\u00f8rn",
+        "last_name": "Hansen",
+        "spent": 72.27
+      },
+      {
+        "country": "Austria",
+        "first_name": "Astrid",
+        "last_name": "Gruber",
+        "spent": 69.3
+      },
+      {
+        "country": "Netherlands",
+        "first_name": "Johannes",
+        "last_name": "Van der Berg",
+        "spent": 65.34
+      },
+      {
+        "country": "Belgium",
+        "first_name": "Daan",
+        "last_name": "Peeters",
+        "spent": 60.39
+      },
+      {
+        "country": "Italy",
+        "first_name": "Lucas",
+        "last_name": "Mancini",
+        "spent": 50.49
+      },
+      {
+        "country": "Argentina",
+        "first_name": "Diego",
+        "last_name": "Guti\u00e9rrez",
+        "spent": 39.6
+      },
+      {
+        "country": "Denmark",
+        "first_name": "Kara",
+        "last_name": "Nielsen",
+        "spent": 37.62
+      }
+    ],
+    "top_genre_per_country": [
+      {
+        "country": "USA",
+        "genre": "Rock",
+        "purchases": 561
+      },
+      {
+        "country": "Canada",
+        "genre": "Rock",
+        "purchases": 333
+      },
+      {
+        "country": "France",
+        "genre": "Rock",
+        "purchases": 211
+      },
+      {
+        "country": "Brazil",
+        "genre": "Rock",
+        "purchases": 205
+      },
+      {
+        "country": "Germany",
+        "genre": "Rock",
+        "purchases": 194
+      },
+      {
+        "country": "United Kingdom",
+        "genre": "Rock",
+        "purchases": 166
+      },
+      {
+        "country": "Czech Republic",
+        "genre": "Rock",
+        "purchases": 143
+      },
+      {
+        "country": "Portugal",
+        "genre": "Rock",
+        "purchases": 108
+      },
+      {
+        "country": "India",
+        "genre": "Rock",
+        "purchases": 102
+      },
+      {
+        "country": "Ireland",
+        "genre": "Rock",
+        "purchases": 72
+      },
+      {
+        "country": "Chile",
+        "genre": "Rock",
+        "purchases": 61
+      },
+      {
+        "country": "Sweden",
+        "genre": "Rock",
+        "purchases": 60
+      },
+      {
+        "country": "Finland",
+        "genre": "Rock",
+        "purchases": 46
+      },
+      {
+        "country": "Spain",
+        "genre": "Rock",
+        "purchases": 46
+      },
+      {
+        "country": "Hungary",
+        "genre": "Rock",
+        "purchases": 44
+      },
+      {
+        "country": "Austria",
+        "genre": "Rock",
+        "purchases": 40
+      },
+      {
+        "country": "Norway",
+        "genre": "Rock",
+        "purchases": 40
+      },
+      {
+        "country": "Poland",
+        "genre": "Rock",
+        "purchases": 40
+      },
+      {
+        "country": "Italy",
+        "genre": "Rock",
+        "purchases": 35
+      },
+      {
+        "country": "Australia",
+        "genre": "Rock",
+        "purchases": 34
+      },
+      {
+        "country": "Netherlands",
+        "genre": "Rock",
+        "purchases": 33
+      },
+      {
+        "country": "Belgium",
+        "genre": "Rock",
+        "purchases": 26
+      },
+      {
+        "country": "Denmark",
+        "genre": "Rock",
+        "purchases": 24
+      },
+      {
+        "country": "Argentina",
+        "genre": "Alternative & Punk",
+        "purchases": 17
+      }
+    ],
+    "longest_tracks": [
+      {
+        "name": "Occupation / Precipice",
+        "minutes": 88.1
+      },
+      {
+        "name": "Through a Looking Glass",
+        "minutes": 84.8
+      },
+      {
+        "name": "Greetings from Earth, Pt. 1",
+        "minutes": 49.3
+      },
+      {
+        "name": "The Man With Nine Lives",
+        "minutes": 49.3
+      },
+      {
+        "name": "Battlestar Galactica, Pt. 2",
+        "minutes": 49.3
+      },
+      {
+        "name": "Battlestar Galactica, Pt. 1",
+        "minutes": 49.2
+      },
+      {
+        "name": "Murder On the Rising Star",
+        "minutes": 48.9
+      },
+      {
+        "name": "Battlestar Galactica, Pt. 3",
+        "minutes": 48.8
+      },
+      {
+        "name": "Take the Celestra",
+        "minutes": 48.8
+      },
+      {
+        "name": "Fire In Space",
+        "minutes": 48.8
+      }
+    ],
+    "customer_artist_spend_top": [
+      {
+        "first_name": "Hugh",
+        "last_name": "O'Reilly",
+        "artist": "Queen",
+        "spent": 27.72
+      },
+      {
+        "first_name": "Wyatt",
+        "last_name": "Girard",
+        "artist": "Frank Sinatra",
+        "spent": 23.76
+      },
+      {
+        "first_name": "Fran\u00e7ois",
+        "last_name": "Tremblay",
+        "artist": "The Who",
+        "spent": 19.8
+      },
+      {
+        "first_name": "Franti\u0161ek",
+        "last_name": "Wichterlov\u00e1",
+        "artist": "Kiss",
+        "spent": 19.8
+      },
+      {
+        "first_name": "Helena",
+        "last_name": "Hol\u00fd",
+        "artist": "Red Hot Chili Peppers",
+        "spent": 19.8
+      },
+      {
+        "first_name": "Robert",
+        "last_name": "Brown",
+        "artist": "Creedence Clearwater Revival",
+        "spent": 19.8
+      },
+      {
+        "first_name": "Aaron",
+        "last_name": "Mitchell",
+        "artist": "James Brown",
+        "spent": 19.8
+      },
+      {
+        "first_name": "Heather",
+        "last_name": "Leacock",
+        "artist": "House Of Pain",
+        "spent": 18.81
+      },
+      {
+        "first_name": "Niklas",
+        "last_name": "Schr\u00f6der",
+        "artist": "Queen",
+        "spent": 18.81
+      },
+      {
+        "first_name": "Hugh",
+        "last_name": "O'Reilly",
+        "artist": "Nirvana",
+        "spent": 18.81
+      }
+    ]
+  }
+}

@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Music store sales, explained simply 🎧</title>
+<style>
+:root{--bg:#0f172a;--card:#1e293b;--ink:#f1f5f9;--mut:#94a3b8;--acc:#38bdf8;--warn:#fbbf24}
+*{box-sizing:border-box}body{margin:0;font-family:system-ui,-apple-system,Segoe UI,Roboto,sans-serif;
+background:var(--bg);color:var(--ink);line-height:1.55}
+.wrap{max-width:1080px;margin:0 auto;padding:24px 16px 64px}
+h1{font-size:clamp(26px,4vw,40px);margin:8px 0 4px}.sub{color:var(--mut);max-width:760px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:14px;margin:20px 0}
+.card{background:var(--card);border:1px solid #334155;border-radius:16px;padding:18px}
+.card .label{color:var(--mut);font-size:13px;text-transform:uppercase;letter-spacing:.06em}
+.card .big{font-size:30px;font-weight:700;margin:4px 0}
+.card p{color:var(--mut);margin:4px 0 0;font-size:14px}
+button{background:#334155;color:var(--ink);border:0;border-radius:999px;
+padding:8px 16px;cursor:pointer;font-size:14px;margin:0 8px 8px 0}
+button.on{background:var(--acc);color:#082f49;font-weight:700}
+.bar-row{display:grid;grid-template-columns:190px 1fr 110px;gap:10px;align-items:center;margin:8px 0;font-size:14px}
+.bar{height:16px;background:#334155;border-radius:8px;overflow:hidden}
+.bar i{display:block;height:100%;background:var(--acc)}
+.small{color:var(--mut);font-size:14px}.verdict{border-left:4px solid var(--warn)}
+details{background:var(--card);border:1px solid #334155;border-radius:12px;padding:12px 16px;margin:8px 0}
+summary{cursor:pointer;font-weight:600}a{color:var(--acc)}
+input[type=range]{width:100%}label.sl{display:block;margin:10px 0 2px;font-size:14px}
+</style></head><body><div class="wrap">
+<p class="small">BY PRANSHU SHRIVASTAVA · SENIOR DATA ANALYST</p>
+<h1>Music store sales, explained simply 🎧</h1><p class="sub">11 SQL questions about a digital music store — every answer verified by running the queries against the actual data.</p>
+<div class="grid" id="cards"></div>
+<div class="card"><h2>Explore the numbers</h2>
+<p class="small">Tap a view. Longer bar = bigger.</p><p id="btns"></p><div id="bars"></div></div>
+
+<div class="card verdict"><h2>The honest verdict</h2><p>Hold the promotional festival in <strong>Prague</strong>, invite <strong>Led Zeppelin / U2 / Deep Purple</strong> tribute acts (most rock tracks in catalogue), and protect the Czech customer base — the top two customers overall are Czech. USA has the most invoices (131) but lower spend per customer than Czech Republic.</p></div>
+<h2>Words we used, translated</h2><details><summary>Invoice</summary><p>One purchase bill; a customer can have many invoices.</p></details><details><summary>Genre revenue</summary><p>Money from tracks of that genre across all invoice lines.</p></details><details><summary>Window function / RANK</summary><p>SQL that ranks rows inside each country — used for top customer/genre per country.</p></details>
+<p class="small">Built by Pranshu Shrivastava · <a href="https://github.com/pranshushrivastava10/Music_Store_Analyst">GitHub repo</a> · SQL queries + verified answers in the repo.</p></div>
+<script>
+const CARDS=[["Total revenue", "$4,709.43", "614 invoices, 59 customers, 3,503 tracks."], ["Best city for a festival", "Prague", "$273.24 revenue \u2014 ahead of Mountain View and London."], ["Best customer", "Franti\u0161ek Wichterlov\u00e1", "$144.54 spent (Czech Republic)."], ["Rock rules", "59 listeners", "Rock is the top genre in almost every country and 55% of genre revenue."]], VIEWS={"Revenue by country": [{"label": "USA", "value": 1040.49, "display": "$1,040.49"}, {"label": "Canada", "value": 535.59, "display": "$535.59"}, {"label": "Brazil", "value": 427.68, "display": "$427.68"}, {"label": "France", "value": 389.07, "display": "$389.07"}, {"label": "Germany", "value": 334.62, "display": "$334.62"}, {"label": "Czech Republic", "value": 273.24, "display": "$273.24"}, {"label": "Portugal", "value": 185.13, "display": "$185.13"}, {"label": "United Kingdom", "value": 245.52, "display": "$245.52"}, {"label": "India", "value": 183.15, "display": "$183.15"}, {"label": "Ireland", "value": 114.84, "display": "$114.84"}, {"label": "Chile", "value": 97.02, "display": "$97.02"}, {"label": "Spain", "value": 98.01, "display": "$98.01"}, {"label": "Finland", "value": 79.2, "display": "$79.20"}, {"label": "Sweden", "value": 75.24, "display": "$75.24"}, {"label": "Poland", "value": 76.23, "display": "$76.23"}, {"label": "Netherlands", "value": 65.34, "display": "$65.34"}, {"label": "Hungary", "value": 78.21, "display": "$78.21"}, {"label": "Denmark", "value": 37.62, "display": "$37.62"}, {"label": "Australia", "value": 81.18, "display": "$81.18"}, {"label": "Norway", "value": 72.27, "display": "$72.27"}, {"label": "Italy", "value": 50.49, "display": "$50.49"}, {"label": "Austria", "value": 69.3, "display": "$69.30"}, {"label": "Belgium", "value": 60.39, "display": "$60.39"}, {"label": "Argentina", "value": 39.6, "display": "$39.60"}], "Revenue by genre": [{"label": "Rock", "value": 2608.65, "display": "$2,608.65"}, {"label": "Metal", "value": 612.81, "display": "$612.81"}, {"label": "Alternative & Punk", "value": 487.08, "display": "$487.08"}, {"label": "Latin", "value": 165.33, "display": "$165.33"}, {"label": "R&B/Soul", "value": 157.41, "display": "$157.41"}, {"label": "Blues", "value": 122.76, "display": "$122.76"}, {"label": "Jazz", "value": 119.79, "display": "$119.79"}, {"label": "Alternative", "value": 115.83, "display": "$115.83"}, {"label": "Easy Listening", "value": 73.26, "display": "$73.26"}, {"label": "Pop", "value": 62.37, "display": "$62.37"}, {"label": "Electronica/Dance", "value": 54.45, "display": "$54.45"}, {"label": "Classical", "value": 46.53, "display": "$46.53"}, {"label": "Reggae", "value": 34.65, "display": "$34.65"}, {"label": "Hip Hop/Rap", "value": 32.67, "display": "$32.67"}, {"label": "Heavy Metal", "value": 7.92, "display": "$7.92"}, {"label": "Soundtrack", "value": 4.95, "display": "$4.95"}, {"label": "TV Shows", "value": 1.98, "display": "$1.98"}, {"label": "Drama", "value": 0.99, "display": "$0.99"}], "Top rock artists": [{"label": "Led Zeppelin", "value": 114.0, "display": "114 tracks"}, {"label": "U2", "value": 112.0, "display": "112 tracks"}, {"label": "Deep Purple", "value": 92.0, "display": "92 tracks"}, {"label": "Iron Maiden", "value": 81.0, "display": "81 tracks"}, {"label": "Pearl Jam", "value": 54.0, "display": "54 tracks"}, {"label": "Van Halen", "value": 52.0, "display": "52 tracks"}, {"label": "Queen", "value": 45.0, "display": "45 tracks"}, {"label": "The Rolling Stones", "value": 41.0, "display": "41 tracks"}, {"label": "Creedence Clearwater Revival", "value": 40.0, "display": "40 tracks"}, {"label": "Kiss", "value": 35.0, "display": "35 tracks"}], "Best customers": [{"label": "Franti\u0161ek Wichterlov\u00e1", "value": 144.54, "display": "$144.54"}, {"label": "Helena Hol\u00fd", "value": 128.7, "display": "$128.70"}, {"label": "Hugh O'Reilly", "value": 114.84, "display": "$114.84"}, {"label": "Manoj Pareek", "value": 111.87, "display": "$111.87"}, {"label": "Lu\u00eds Gon\u00e7alves", "value": 108.9, "display": "$108.90"}]}, D={};
+document.getElementById('cards').innerHTML=CARDS.map(c=>
+ '<div class="card"><div class="label">'+c[0]+'</div><div class="big">'+c[1]+
+ '</div><p>'+c[2]+'</p></div>').join('');
+const btns=document.getElementById('btns');
+Object.keys(VIEWS).forEach((v,i)=>{
+ const b=document.createElement('button');b.textContent=v;
+ if(i===0)b.className='on';
+ b.onclick=()=>{btns.querySelectorAll('button').forEach(x=>x.classList.remove('on'));
+  b.classList.add('on');bars(v);};
+ btns.appendChild(b);});
+function bars(view){
+ const rows=VIEWS[view].slice(0,12),max=Math.max(...rows.map(r=>r.value));
+ document.getElementById('bars').innerHTML=rows.map(r=>
+  '<div class="bar-row"><span>'+r.label+'</span><div class="bar"><i style="width:'+
+  (r.value/max*100)+'%"></i></div><span>'+r.display+'</span></div>').join('');
+}
+bars(Object.keys(VIEWS)[0]);
+
+</script></body></html>
